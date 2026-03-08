@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mughal Royal Wedding</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Container for floating petals and birds -->
+    <div id="ambient-container"></div>
+
+    <main id="scroller">
+        <!-- 1. Hero Section -->
+        <section id="hero" class="panel">
+            <video autoplay loop muted playsinline id="hero-video">
+                <source src="Video_home.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <header class="brand-header">
+                <div class="brand-ornament">✧</div>
+                <h1>
+                    <span class="brand-mn">MN</span><br>
+                    <span class="brand-corp">Corporation</span>
+                </h1>
+            </header>
+            
+            <!-- Glassmorphism Box Overlay -->
+            <div class="hero-glass-box portrait-card">
+                <div class="glass-shine"></div>
+                <div class="glass-inner-light"></div>
+                <div class="glass-content announcement-content">
+                    <h2 class="names-text">Radha</h2>
+                    <h2 class="names-text ampersand">&amp;</h2>
+                    <h2 class="names-text">Krishna</h2>
+                    <div class="golden-divider divider-long"></div>
+                    <h3 class="married-text">WE'RE GETTING MARRIED!</h3>
+                    <div class="golden-divider divider-long"></div>
+                    <p class="date-text">THURSDAY, FEBRUARY 14TH, 2030</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="sections-video-bg">
+            <video autoplay muted loop playsinline>
+                <source src="BG3.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- 2. Coming Soon Countdown -->
+        <section id="coming-soon" class="panel coming-soon-panel">
+            <div class="coming-soon-overlay"></div>
+
+            <div class="content-wrapper coming-soon-content">
+                <h2 class="section-title coming-soon-title">Coming Soon</h2>
+                <div class="countdown-timer elegant-countdown" id="countdown">
+                    <div class="time-box"><span id="days">00</span><label>Days</label></div>
+                    <div class="time-box"><span id="hours">00</span><label>Hours</label></div>
+                    <div class="time-box"><span id="minutes">00</span><label>Minutes</label></div>
+                    <div class="time-box"><span id="seconds">00</span><label>Seconds</label></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. About Us -->
+        <section id="about-us" class="panel about-us-panel">
+            <div class="about-us-overlay"></div>
+
+            <div class="content-wrapper about-us-content">
+                <h2 class="section-title about-us-title fade-up">About Us</h2>
+                
+                <div class="about-grid">
+                    <!-- Bride Section -->
+                    <div class="person-card card-bride fade-up">
+                        <div class="person-image left">
+                            <img src="Radha_transparent.png" alt="Radha">
+                        </div>
+                        <div class="person-info right">
+                            <h3 class="person-title bride-title">THE BRIDE</h3>
+                            <div class="person-desc-box bride-desc">
+                                <p>Radiant as the morning lotus, her grace brings light to every room. A soul of pure elegance and boundless love.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Groom Section -->
+                    <div class="person-card card-groom fade-up" style="animation-delay: 0.2s;">
+                        <div class="person-image left">
+                            <img src="Krishna_transparent.png" alt="Krishna">
+                        </div>
+                        <div class="person-info right">
+                            <h3 class="person-title groom-title">THE GROOM</h3>
+                            <div class="person-desc-box groom-desc">
+                                <p>Steadfast and kind-hearted, walking paths lined with honor and devotion. His strength is the foundation of their future.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Love Story Timeline -->
+        <section id="love-story" class="panel love-story-panel">
+            <div class="love-story-overlay"></div>
+
+            <div class="content-wrapper love-story-content">
+                <h2 class="love-story-title fade-up">Love Story</h2>
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+                    <!-- Event 1 -->
+                    <div class="timeline-row fade-up">
+                        <div class="timeline-content left-content">
+                            <h3>Our First Meet</h3>
+                            <span class="date">July 1st, 2013</span>
+                            <p>School Days</p>
+                        </div>
+                        <div class="timeline-node"></div>
+                        <div class="timeline-image right-image">
+                            <img src="Radha Krishna 1.jpeg" alt="Our First Meet">
+                        </div>
+                    </div>
+                    <!-- Event 2 -->
+                    <div class="timeline-row fade-up">
+                        <div class="timeline-image left-image">
+                            <img src="Radha Krishna 2.jpeg" alt="We Became Friends">
+                        </div>
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content right-content">
+                            <h3>We Became Friends</h3>
+                            <span class="date">September 12th, 2014</span>
+                        </div>
+                    </div>
+                    <!-- Event 3 -->
+                    <div class="timeline-row fade-up">
+                        <div class="timeline-content left-content">
+                            <h3>We Became Lovers</h3>
+                            <span class="date">February 14th, 2018</span>
+                        </div>
+                        <div class="timeline-node"></div>
+                        <div class="timeline-image right-image">
+                            <img src="Radha Krishna 3.jpeg" alt="We Became Lovers">
+                        </div>
+                    </div>
+                    <!-- Event 4 -->
+                    <div class="timeline-row fade-up">
+                        <div class="timeline-image left-image">
+                            <img src="Radha Krishna 4.jpeg" alt="Our First Date">
+                        </div>
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content right-content">
+                            <h3>Our First Date</h3>
+                            <span class="date">July 4th, 2019</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Gallery -->
+        <section id="gallery" class="panel bg-floral gallery-section">
+            <div class="content-wrapper">
+                <h2 class="gallery-title fade-up">Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item fade-up"><img src="Gallery 1.jpeg" alt="Gallery 1"></div>
+                    <div class="gallery-item fade-up"><img src="Gallery 2.jpeg" alt="Gallery 2"></div>
+                    <div class="gallery-item fade-up"><img src="Gallery 3.jpeg" alt="Gallery 3"></div>
+                    <div class="gallery-item fade-up"><img src="Gallery 4.jpeg" alt="Gallery 4"></div>
+                    <div class="gallery-item fade-up"><img src="Gallery 5.jpeg" alt="Gallery 5"></div>
+                    <div class="gallery-item fade-up"><img src="Gallery 6.jpeg" alt="Gallery 6"></div>
+                </div>
+            </div>
+            <!-- Lightbox -->
+            <div id="lightbox" class="lightbox">
+                <span class="close-lightbox">&times;</span>
+                <img class="lightbox-content" id="lightbox-img">
+            </div>
+        </section>
+
+        <!-- 6. Time & Place -->
+        <section id="time-place" class="panel bg-floral time-place-section">
+            <div class="content-wrapper">
+                <h2 class="section-title time-place-title fade-up">Time & Place</h2>
+                <div class="venue-container fade-up">
+                    <div class="info-box">
+                        <h3>Wedding Date</h3>
+                        <p>14th February 2030</p>
+                    </div>
+                    <div class="info-box">
+                        <h3>Time</h3>
+                        <p>7:00 PM onwards</p>
+                    </div>
+                    
+                    <h3 class="venue-title">Venue</h3>
+                    <video class="venue-video" autoplay muted loop playsinline>
+                        <source src="venue.mp4" type="video/mp4">
+                    </video>
+                    
+                    <p class="venue-address">Prem Mandir, Vrindavan</p>
+                    <a href="https://maps.google.com/?q=Prem+Mandir+Vrindavan" target="_blank" class="map-button">Click Here For Directions</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Quote Section -->
+        <section id="quote" class="quote-section">
+            <div class="content-wrapper">
+                <div class="quote-box fade-up">
+                    <p class="quote-text">"Once in a while, right in the middle of an ordinary life,<br>love gives us a fairy tale."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Message Wall -->
+        <section id="message-wall" class="panel bg-dark message-wall-section">
+            <div class="content-wrapper">
+                <h2 class="message-wall-title fade-up">Message Wall</h2>
+                <div class="messages-grid">
+                    <div class="message-box fade-up">
+                        <p class="message-text">"Wishing you a lifetime of joy, love, and endless blessings. What a beautiful union."</p>
+                        <p class="message-author">— Aisha & Rahul</p>
+                    </div>
+                    <div class="message-box fade-up">
+                        <p class="message-text">"May your journey together be as royal and magnificent as this celebration."</p>
+                        <p class="message-author">— The Sharma Family</p>
+                    </div>
+                    <div class="message-box fade-up">
+                        <p class="message-text">"Two beautiful souls perfectly matched. Congratulations on your wedding!"</p>
+                        <p class="message-author">— Priya M.</p>
+                    </div>
+                    <div class="message-box fade-up">
+                        <p class="message-text">"May your love story continue to blossom with happiness and grace."</p>
+                        <p class="message-author">— Neha & Arjun</p>
+                    </div>
+                    <div class="message-box fade-up">
+                        <p class="message-text">"Wishing you both a lifetime filled with laughter, devotion and beautiful memories."</p>
+                        <p class="message-author">— Rohan</p>
+                    </div>
+                    <div class="message-box fade-up">
+                        <p class="message-text">"Your love is truly inspiring. May your married life be magical."</p>
+                        <p class="message-author">— Kavya</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. RSVP -->
+        <section id="rsvp" class="panel bg-royal rsvp-section">
+            <div class="content-wrapper">
+                <h2 class="rsvp-title">RSVP</h2>
+                <p class="rsvp-intro">We look forward to your presence</p>
+                <form id="rsvp-form" class="fade-up">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" name="guests" placeholder="Number of Guests" min="1" max="10" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Message (Optional)" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="rsvp-button">Send RSVP</button>
+                </form>
+                <div id="rsvp-success-message" class="success-message">
+                    Thank you! Your RSVP has been submitted successfully.
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Footer -->
+        <footer class="site-footer">
+            <p>Made by MN Corporation</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
